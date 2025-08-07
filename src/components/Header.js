@@ -48,7 +48,7 @@ function Header() {
                             <User size={24} color="white" />
                         </div>
                         <div style={styles.logoText}>
-                            <h1 style={styles.logoTitle}>MyApp</h1>
+                            <h1 style={styles.logoTitle}>Dev's App</h1>
                             <p style={styles.logoSubtitle}>Professional Dashboard</p>
                         </div>
                     </div>
